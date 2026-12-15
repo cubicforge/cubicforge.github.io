@@ -22,6 +22,6 @@ and magic rituals, all in the same world.
 | The game | The game's systems and the full list of items and blocks |
 | Mods | How to make mods, from `mod.json` to scripts |
 | Development | How to build, test and measure the performance of the code |
-| About | How the game is made and how versions work |
+| About | How the game is made |
 
 Press **Ctrl K** to search any page, section, item or block.

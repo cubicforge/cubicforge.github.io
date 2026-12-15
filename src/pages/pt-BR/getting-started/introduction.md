@@ -22,6 +22,6 @@ rede de armazenamento e rituais mágicos, tudo no mesmo mundo.
 | O jogo | Os sistemas do jogo e a lista completa de itens e blocos |
 | Mods | Como criar mods, do `mod.json` aos scripts |
 | Desenvolvimento | Como compilar, testar e medir o desempenho do código |
-| Sobre | Como o jogo é feito e como funcionam as versões |
+| Sobre | Como o jogo é feito |
 
 Use **Ctrl K** para pesquisar qualquer página, seção, item ou bloco.
