@@ -41,7 +41,6 @@ export const NAV = [
     title: { 'pt-BR': 'Sobre', 'en-US': 'About' },
     pages: [
       { path: 'about/ai', title: { 'pt-BR': 'Um jogo feito por IA', 'en-US': 'A game made by AI' } },
-      { path: 'about/versions', title: { 'pt-BR': 'Versões', 'en-US': 'Versions' } },
     ],
   },
 ];
