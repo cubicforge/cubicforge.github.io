@@ -1,6 +1,6 @@
 # Introduction
 
-**Cubeforge** is a survival and automation block (voxel) game. You start empty-handed in an endless
+**Cubicforge** is a survival and automation block (voxel) game. You start empty-handed in an endless
 generated world and end with a base that runs on its own: generators, shafts, a smeltery, a storage network
 and magic rituals, all in the same world.
 

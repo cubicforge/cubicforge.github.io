@@ -1,6 +1,6 @@
 # Introdução
 
-O **Cubeforge** é um jogo de blocos (voxel) de sobrevivência e automação. Você começa com as mãos vazias
+O **Cubicforge** é um jogo de blocos (voxel) de sobrevivência e automação. Você começa com as mãos vazias
 em um mundo gerado sem fim e termina com uma base que trabalha sozinha: geradores, eixos, uma fundição, uma
 rede de armazenamento e rituais mágicos, tudo no mesmo mundo.
 

@@ -13,6 +13,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { PNG } from 'pngjs';
+import { renameGame } from './display-name.mjs';
 
 const SITE = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const arg = process.argv.find((a) => a.startsWith('--game='));
@@ -46,7 +47,7 @@ function codemapTable(text, title) {
 /** A modding guide as a site page: drops the link to the other language (the site has its own switch). */
 function syncGuide(file, lang) {
   let md = fs.readFileSync(path.join(GAME, 'Docs', 'Mods', file), 'utf8');
-  md = md.replace(/^\*(English version|Versão em português)[^\n]*\n+/m, '');
+  md = renameGame(md.replace(/^\*(English version|Versão em português)[^\n]*\n+/m, ''));
   const out = path.join(SITE, 'src', 'pages', lang, 'mods', 'guide.md');
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, md);

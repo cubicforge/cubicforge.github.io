@@ -1,6 +1,6 @@
 # Um jogo feito por IA
 
-O Cubeforge é um experimento: a ideia do projeto é descobrir até onde um jogo completo pode ser desenvolvido
+O Cubicforge é um experimento: a ideia do projeto é descobrir até onde um jogo completo pode ser desenvolvido
 por uma IA.
 
 ## O que a IA faz

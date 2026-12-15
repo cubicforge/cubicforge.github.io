@@ -57,7 +57,7 @@
         <v-card class="gallery-window mx-auto" rounded="lg" elevation="8">
           <div class="window-bar">
             <span class="dot bg-red" /><span class="dot bg-amber" /><span class="dot bg-green" />
-            <span class="window-name">Cubeforge — {{ pick(FEATURES[shot].title) }}</span>
+            <span class="window-name">Cubicforge — {{ pick(FEATURES[shot].title) }}</span>
           </div>
           <v-window v-model="shot">
             <v-window-item v-for="f in FEATURES" :key="f.shot">
@@ -149,7 +149,7 @@ const T = {
     'pt-BR': 'Um mundo de blocos sem fim, máquinas, fundição, rede digital, magia e chefes. Tudo documentado aqui.',
     'en-US': 'An endless block world, machines, a smeltery, a digital network, magic and bosses. All documented here.',
   },
-  why: { 'pt-BR': 'Por que o Cubeforge?', 'en-US': 'Why Cubeforge?' },
+  why: { 'pt-BR': 'Por que o Cubicforge?', 'en-US': 'Why Cubicforge?' },
   galleryTitle: { 'pt-BR': 'Galeria', 'en-US': 'Gallery' },
   galleryText: { 'pt-BR': 'Os sistemas do jogo, um por imagem.', 'en-US': 'The game\'s systems, one per picture.' },
   whyOverline: { 'pt-BR': 'Um jogo completo', 'en-US': 'A complete game' },
@@ -232,7 +232,7 @@ function scrollTo(id) {
   document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
 }
 
-onMounted(() => { document.title = 'Cubeforge Docs'; });
+onMounted(() => { document.title = 'Cubicforge Docs'; });
 </script>
 
 <style scoped>

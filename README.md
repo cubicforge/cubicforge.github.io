@@ -1,6 +1,6 @@
-# Cubeforge Docs
+# Cubicforge Docs
 
-Site de documentação do Cubeforge, no estilo do site do Vuetify: Vue 3 + Vuetify + Vite, páginas em
+Site de documentação do Cubicforge, no estilo do site do Vuetify: Vue 3 + Vuetify + Vite, páginas em
 markdown, em português do Brasil e em inglês.
 
 ## Rodar

@@ -1,4 +1,4 @@
-# Guia de criação de mods do Cubeforge
+# Guia de criação de mods do Cubicforge
 
 
 Um mod é uma pasta com um arquivo `mod.json` e as texturas dele. Ele pode acrescentar **blocos**,

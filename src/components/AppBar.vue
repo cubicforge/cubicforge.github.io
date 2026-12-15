@@ -3,7 +3,8 @@
   <v-app-bar flat border="b" height="64">
     <v-app-bar-nav-icon @click="emit('update:drawer', !drawer)" />
     <router-link :to="`/${locale}`" class="d-flex align-center ml-2 mr-4">
-      <img :src="logo" alt="Cubeforge" height="28" class="pixelated" />
+      <img :src="icon" alt="" height="28" width="28" class="pixelated mr-2" />
+      <span class="brand">{{ GAME_NAME }}</span>
     </router-link>
     <v-btn
       class="search-btn text-medium-emphasis"
@@ -50,7 +51,9 @@ const theme = useTheme();
 const { smAndUp, mdAndUp, lgAndUp } = useDisplay();
 const { locale, t } = useLocale();
 const search = ref(false);
-const logo = `${import.meta.env.BASE_URL}generated/logo.png`;
+// Icon and name as text: the logo image still reads the old name (see the rename task).
+const icon = `${import.meta.env.BASE_URL}generated/icon.png`;
+const GAME_NAME = 'Cubicforge';
 
 /** The same page in the other language. */
 function switchLocale(code) {
@@ -74,3 +77,8 @@ function onKey(e) {
 onMounted(() => window.addEventListener('keydown', onKey));
 onBeforeUnmount(() => window.removeEventListener('keydown', onKey));
 </script>
+
+<style scoped>
+.brand { font-weight: 800; font-size: 1.2rem; letter-spacing: 0.04em; color: rgb(var(--v-theme-on-surface)); }
+a { text-decoration: none; }
+</style>

@@ -1,6 +1,6 @@
 # A game made by AI
 
-Cubeforge is an experiment: the whole point of the project is to find out how far a complete game can be
+Cubicforge is an experiment: the whole point of the project is to find out how far a complete game can be
 developed by an AI.
 
 ## What the AI does

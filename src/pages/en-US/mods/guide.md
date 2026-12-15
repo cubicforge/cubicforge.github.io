@@ -1,4 +1,4 @@
-# Cubeforge modding guide
+# Cubicforge modding guide
 
 
 A mod is a folder with a `mod.json` file and its textures. It can add **blocks**, **items** and

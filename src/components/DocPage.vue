@@ -56,7 +56,7 @@ function collect() {
   if (!root) return;
   const els = [...root.querySelectorAll('h2[id], h3[id]')];
   headings.value = els.map((el) => ({ id: el.id, text: el.textContent.trim(), level: Number(el.tagName[1]) }));
-  document.title = `${root.querySelector('h1')?.textContent.trim() || 'Cubeforge'} | Cubeforge Docs`;
+  document.title = `${root.querySelector('h1')?.textContent.trim() || 'Cubicforge'} | Cubicforge Docs`;
   observer?.disconnect();
   observer = new IntersectionObserver((entries) => {
     const visible = entries.filter((e) => e.isIntersecting).map((e) => e.target.id);
