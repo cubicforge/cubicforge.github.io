@@ -1,7 +1,7 @@
 <!-- Top bar: menu button, logo, search, language and theme. -->
 <template>
   <v-app-bar flat border="b" height="64">
-    <v-app-bar-nav-icon v-if="!route.meta.home || !lgAndUp" @click="emit('update:drawer', !drawer)" />
+    <v-app-bar-nav-icon @click="emit('update:drawer', !drawer)" />
     <router-link :to="`/${locale}`" class="d-flex align-center ml-2 mr-4">
       <img :src="logo" alt="Cubeforge" height="28" class="pixelated" />
     </router-link>

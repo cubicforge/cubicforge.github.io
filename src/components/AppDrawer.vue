@@ -1,6 +1,6 @@
 <!-- Side menu: one group per section, opened on the section of the current page. -->
 <template>
-  <v-navigation-drawer :model-value="modelValue" border="e" width="280" @update:model-value="emit('update:modelValue', $event)">
+  <v-navigation-drawer :model-value="modelValue" :temporary="temporary" border="e" width="280" @update:model-value="emit('update:modelValue', $event)">
     <v-list v-model:opened="opened" nav density="compact" color="primary" class="py-4">
       <v-list-group v-for="section in NAV" :key="section.icon" :value="section.icon">
         <template #activator="{ props }">
@@ -28,7 +28,7 @@ import { NAV } from '../nav.js';
 import { useLocale } from '../i18n.js';
 import catalog from '../generated/meta.json';
 
-defineProps({ modelValue: Boolean });
+defineProps({ modelValue: Boolean, temporary: Boolean });
 const emit = defineEmits(['update:modelValue']);
 const route = useRoute();
 const { locale, t, pick } = useLocale();
