@@ -39,7 +39,9 @@ site poder ser gerado num servidor sem o jogo.
 
 ## Publicar
 
-`BASE` é a pasta onde o site fica: `/` num domínio próprio, `/<repositório>/` no GitHub Pages.
+O site está em https://cubicforge.github.io (repositório `cubicforge/cubicforge.github.io`).
+
+`BASE` é a pasta onde o site fica: `/` num domínio próprio ou num repositório `<dono>.github.io`, `/<repositório>/` nos outros repositórios do GitHub Pages.
 
 - **GitHub Pages:** o `.github/workflows/deploy.yml` publica a cada push na `main` (em Settings > Pages,
   Source = GitHub Actions).

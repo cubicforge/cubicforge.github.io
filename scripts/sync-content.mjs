@@ -3,7 +3,7 @@
 //   - the modding guides (Docs/Mods, pt-BR and en-US) as site pages
 //   - the item and block tables of Docs/CODEMAP.md as JSON (catalog pages)
 //   - the block icons, cut from the texture atlas (Import/atlas.png) into one small sprite sheet
-//   - the logo, the icon and the store screenshots
+//   - the icon and the store screenshots (the logo is public/brand/logo.png, see make-logo.py)
 //
 //   node scripts/sync-content.mjs [--game=<path to cubeforge_unreal>]
 //
@@ -91,7 +91,6 @@ function syncBlockIcons(blocks) {
 /** Logo, icon and screenshots. */
 function syncImages() {
   const copies = [
-    ['Import/branding/logo_horizontal_x4.png', 'logo.png'],
     ['Import/branding/icon_256.png', 'icon.png'],
     ['Import/branding/icon_32.png', 'favicon.png'],
   ];

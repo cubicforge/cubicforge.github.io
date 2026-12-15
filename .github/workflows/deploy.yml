@@ -23,9 +23,10 @@ jobs:
           cache: npm
       - run: npm ci
       # The game is not on the server: the build keeps the synced files committed in the repository.
+      # A <owner>.github.io repository is served at the root; any other one under /<repository>/.
       - run: npm run build
         env:
-          BASE: /${{ github.event.repository.name }}/
+          BASE: ${{ endsWith(github.event.repository.name, '.github.io') && '/' || format('/{0}/', github.event.repository.name) }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
