@@ -1,0 +1,28 @@
+{
+  "name": "cubeforge-docs",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync-content.mjs",
+    "dev": "vite",
+    "build": "node scripts/sync-content.mjs && vite build && node scripts/spa-fallback.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@mdi/font": "^7.4.47",
+    "highlight.js": "^11.13.0",
+    "vue": "^3.5.47",
+    "vue-router": "^5.7.1",
+    "vuetify": "^4.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.1.1",
+    "markdown-it-anchor": "^10.1.0",
+    "pngjs": "^7.0.0",
+    "sass-embedded": "^1.109.0",
+    "unplugin-vue-markdown": "^32.1.1",
+    "vite": "^8.4.4",
+    "vite-plugin-vuetify": "^2.1.3"
+  }
+}
