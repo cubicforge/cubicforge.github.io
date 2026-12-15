@@ -60,7 +60,6 @@ const stats = computed(() => [
   { value: meta.items.toLocaleString(locale.value), label: locale.value === 'pt-BR' ? 'itens' : 'items' },
   { value: meta.blocks.toLocaleString(locale.value), label: locale.value === 'pt-BR' ? 'blocos' : 'blocks' },
   { value: '2', label: locale.value === 'pt-BR' ? 'idiomas' : 'languages' },
-  { value: meta.version, label: t.value.version },
 ]);
 
 onMounted(() => { document.title = 'Cubeforge Docs'; });

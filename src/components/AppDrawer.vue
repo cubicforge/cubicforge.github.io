@@ -15,9 +15,6 @@
         />
       </v-list-group>
     </v-list>
-    <template #append>
-      <div class="pa-4 text-caption text-medium-emphasis">{{ t.version }}: {{ catalog.version }}</div>
-    </template>
   </v-navigation-drawer>
 </template>
 
@@ -26,12 +23,11 @@ import { nextTick, ref, watch } from 'vue';
 import { useRoute } from 'vue-router';
 import { NAV } from '../nav.js';
 import { useLocale } from '../i18n.js';
-import catalog from '../generated/meta.json';
 
 defineProps({ modelValue: Boolean });
 const emit = defineEmits(['update:modelValue']);
 const route = useRoute();
-const { locale, t, pick } = useLocale();
+const { locale, pick } = useLocale();
 const opened = ref([]);
 
 // The section of the page opened from a link is always open (set after the groups have registered).
