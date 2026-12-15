@@ -104,11 +104,17 @@ function syncImages() {
   }
 }
 
+/** The game version (Config/DefaultGame.ini). */
+function gameVersion() {
+  const ini = fs.readFileSync(path.join(GAME, 'Config', 'DefaultGame.ini'), 'utf8');
+  return (/ProjectVersion=([\d.]+)/.exec(ini) || [])[1] || '';
+}
+
 syncGuide('Guia_de_mods.md', 'pt-BR');
 syncGuide('Modding_guide.md', 'en-US');
 const { items, blocks } = syncCatalog();
 const sprite = syncBlockIcons(blocks);
 syncImages();
 fs.writeFileSync(path.join(GEN_SRC, 'catalog.json'), JSON.stringify({ sprite, items, blocks }));
-fs.writeFileSync(path.join(GEN_SRC, 'meta.json'), JSON.stringify({ items: items.length, blocks: blocks.length }));
-console.log(`synced from ${GAME}: ${items.length} items, ${blocks.length} blocks`);
+fs.writeFileSync(path.join(GEN_SRC, 'meta.json'), JSON.stringify({ version: gameVersion(), items: items.length, blocks: blocks.length }));
+console.log(`synced from ${GAME}: ${items.length} items, ${blocks.length} blocks, version ${gameVersion()}`);
